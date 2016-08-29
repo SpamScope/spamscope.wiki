@@ -1,7 +1,7 @@
 ## System packages
-This is a guide for a complete installation of SpamScope.
+This is a complete guide for SpamScope installation.
 
-The first step is install all requirements and tools that SpamScope use to analyze every mail.
+The first step is install all requirements and tools that **SpamScope** uses to analyze every mail.
 
 For **Debian** system:
 
@@ -10,10 +10,10 @@ apt-get -yqq update
 apt-get -yqq install cmake libffi-dev libfuzzy-dev libxml2-dev libxslt1-dev libyaml-dev p7zip-full python-dev python-pip unrar-free unzip zlib1g-dev
 ```
 
-SpamScope automatically extracts attachments from mail and unzip (unrar, ...) the archives, so it use `unrar-free, unzip, p7zip-full`.
+SpamScope automatically extracts attachments from mail and unzip (unrar, ...) the archives, so it uses `unrar-free, unzip, p7zip-full`.
 
 ## Leiningen
-SpamScope use [streamparse](https://github.com/Parsely/streamparse) project, that use [Leiningen](http://leiningen.org/) to use [Clojure](http://clojure.org/).
+SpamScope uses [streamparse](https://github.com/Parsely/streamparse) project, that uses [Leiningen](http://leiningen.org/) to use [Clojure](http://clojure.org/).
 
 With Clojure you can define Apache Storm topologies.
 
@@ -43,7 +43,7 @@ python setup.py install
 ```
 
 ## Tika App (optional)
-SpamScope can use [Tika App](https://tika.apache.org/) to parsing every attachment mail.
+SpamScope can use [Tika App](https://tika.apache.org/) to parse every attachment mail.
 
 The **Apache Tika** toolkit detects and extracts metadata and text from over a thousand different file types (such as PPT, XLS, and PDF).
 
