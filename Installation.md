@@ -24,7 +24,38 @@ ln -s /opt/lein /usr/local/bin/lein
 lein version
 ```
 
-Clone repository
+## Faup
+**Faup** stands for Finally An Url Parser and is a library and command line tool to parse URLs and normalize fields.
+
+```
+wget https://github.com/stricaud/faup/archive/master.tar.gz -O /opt/faup.tar.gz
+tar zxf /opt/faup.tar.gz -C /opt
+rm -rf /opt/faup.tar.gz
+mkdir -p /opt/faup-master/build
+cd /opt/faup-master/build
+cmake ..
+make
+make install
+echo '/usr/local/lib' | tee -a /etc/ld.so.conf.d/faup.conf
+ldconfig
+cd /opt/faup-master/src/lib/bindings/python
+python setup.py install
+```
+
+## Tika App (optional)
+SpamScope can use [Tika App](https://tika.apache.org/) to parsing every attachment mail.
+
+The **Apache Tika** toolkit detects and extracts metadata and text from over a thousand different file types (such as PPT, XLS, and PDF).
+
+```
+wget https://archive.apache.org/dist/tika/tika-app-1.13.jar -O /opt/tika-app-1.13.jar
+```
+
+To use Tika App JAR with Python you should use [tika-app](https://pypi.python.org/pypi/tika-app) wrapper.
+
+## Last step: SpamScope
+
+Clone repository:
 
 ```
 git clone https://github.com/SpamScope/spamscope.git
@@ -36,8 +67,4 @@ Install requirements in file `requirements.txt` with `python-pip`:
 pip install -r requirements.txt
 ```
 
-There is another requirement: [Faup](https://github.com/stricaud/faup). Install `faup` tool and then python library with:
-
-```
-python setup.py install
-```
+I suggest you to use [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
