@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/SpamScope/spamscope/blob/develop/doc/logo/spamscope.jpg"/></p>
+<p align="center"><img src="https://github.com/SpamScope/spamscope/blob/develop/docs/logo/spamscope.jpg"/></p>
 
 **SpamScope** is an advanced spam analysis tool that use [Apache Storm](http://storm.apache.org/) with [streamparse](https://github.com/Parsely/streamparse) to process a stream of mails. 
 
