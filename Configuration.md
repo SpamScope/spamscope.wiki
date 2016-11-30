@@ -21,7 +21,9 @@ conf
 
 # spamscope.example.yml
 
-This is the main configuration file. It contains the configurations of all `spout` and `bolts`. The following example contains all the options that you can use. I will explain the main options, for the others you can read the inline comments.
+This is the main configuration file. It contains the configurations of all `spout` and `bolts`. The following example contains all the options that you can use. I will explain the main options, for the others ones you can read the inline comments.
+
+Every section in configuration file is related to `bolts` and `spouts`.
 
 ```
 # Spouts configurations
