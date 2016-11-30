@@ -254,7 +254,7 @@ In **mailboxes** section you can set your mails paths. I thought that you could 
   - **priority** is the priority of elaboration. The priority number one is processed before that two. 
   - **path_mails** is the folder of mails for this mailbox.
 
-You can add all mailbox that you want.
+You can add all mailboxes that you want.
 
 ```
 # Spout file on file system
