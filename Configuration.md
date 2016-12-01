@@ -256,6 +256,8 @@ In **mailboxes** section you can set your mails paths. I thought that you could 
 
 You can add all mailboxes that you want.
 
+All __files-mails__ configuration:
+
 ```
 # Spout file on file system
 files-mails:
@@ -294,4 +296,59 @@ files-mails:
             files_pattern: "*"
             priority: 2
             path_mails: /path/mails2
+```
+
+## phishing
+This part is related to the configuration of `phishing` bolt.
+We have two kinds of lists:
+  - **subjects**: where you can put suspicious strings, that you can find in mail subjects
+  - **targets**: where you can put suspicious strings grouped for targets. These strings will check all the others mail parts.
+
+You can have more than one file for list.
+
+__Subjects__ format example:
+
+```
+# Add suspect subjects with dash -
+
+# keywords format:
+
+# - word1 word2
+# - word3
+# - word4
+
+# It's equal to:
+# (word1 AND word2) OR word3 OR word4
+
+- conferma
+- bonifico
+```
+
+__Targets__ format example:
+
+```
+Google:
+    - gmail
+    - google drive
+
+Amazon:
+    - amazon
+```
+
+
+```
+# Phishing bolt configuration
+phishing:
+    lists:
+        subjects: 
+            # Suspect subjects
+            # Example in conf/keywords/subjects.example.yml
+            generic: /path/to/generic_subjects
+            custom: /path/to/custom_subjects
+
+        targets:
+            # Keyword for every targets
+            # Example in conf/keywords/targets.example.yml
+            generic: /path/to/generic_targets
+            custom: /path/to/custom_targets
 ```
