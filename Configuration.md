@@ -38,7 +38,7 @@ In **mailboxes** section you can set your mails paths. I thought that you could 
 
 You can add all mailboxes that you want.
 
-All __files-mails__ configuration:
+All **files-mails** configuration:
 
 ```
 # Spout file on file system
@@ -88,7 +88,7 @@ We have two kinds of lists:
 
 You can have more than one file for list.
 
-__Subjects__ format example:
+**Subjects** format example:
 
 ```
 # Add suspect subjects with dash -
@@ -106,7 +106,7 @@ __Subjects__ format example:
 - bonifico
 ```
 
-__Targets__ format example:
+**Targets** format example:
 
 ```
 Google:
@@ -117,7 +117,7 @@ Amazon:
     - amazon
 ```
 
-All __phishing__ configuration:
+All **phishing** configuration:
 
 ```
 # Phishing bolt configuration
