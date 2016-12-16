@@ -53,6 +53,10 @@ wget https://archive.apache.org/dist/tika/tika-app-1.13.jar -O /opt/tika-app-1.1
 
 To use Tika App JAR with Python you should use [tika-app](https://pypi.python.org/pypi/tika-app) wrapper.
 
+## Thug (optional)
+If you want to analyze the attachments with Thug, follow [these instructions](http://buffer.github.io/thug/doc/build.html) to install it.
+
+
 ## Last step: SpamScope
 
 Clone repository:
