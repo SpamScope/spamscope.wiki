@@ -23,6 +23,12 @@ conf
 
 This is the main configuration file. It contains the configurations of all `spout` and `bolts`. The following example contains all the options that you can use. I will explain the main options, for the others ones you can read the inline comments.
 
+The default path of configuration file is `/etc/spamscope/spamscope.yml`, but it's possible to set the environment variable `SPAMSCOPE_CONF_FILE`:
+
+```
+$ export SPAMSCOPE_CONF_FILE=/etc/spamscope/spamscope.yml
+```
+
 Every section in configuration file is related to `bolts` and `spouts` and they have the same name.
 
 ## files-mails
