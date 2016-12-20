@@ -29,7 +29,7 @@ The default path of configuration file is `/etc/spamscope/spamscope.yml`, but it
 $ export SPAMSCOPE_CONF_FILE=/etc/spamscope/spamscope.yml
 ```
 
-Every section in configuration file is related to `bolts` and `spouts` and they have the same name.
+Every section in configuration file is related to `bolts` and `spouts` and they have the same component name.
 
 ## files-mails
 This part is related to the configuration of `files-mails` spout. This spout works with the mails on file system. The mails can be either on host or on a remote mount in `NFS`.
