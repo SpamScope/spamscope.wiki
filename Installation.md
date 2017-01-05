@@ -56,6 +56,13 @@ To use Tika App JAR with Python you should use [tika-app](https://pypi.python.or
 ## Thug (optional)
 If you want to analyze the attachments with Thug, follow [these instructions](http://buffer.github.io/thug/doc/build.html) to install it.
 
+## VirusTotal (optional)
+It's possible add to results (for mail attachments) VirusTotal report. You need a private API key.
+
+## Redis (optional)
+It's possible to store the results in Redis. In this case you should install `redis` package.
+
+
 
 ## Last step: SpamScope
 
