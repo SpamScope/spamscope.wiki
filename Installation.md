@@ -75,7 +75,7 @@ git clone https://github.com/SpamScope/spamscope.git
 Install requirements in file `requirements.txt` with `python-pip`:
 
 ```
-pip install -r requirements.txt
+python setup.py install
 ```
 
 I suggest you to use [virtualenv](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
