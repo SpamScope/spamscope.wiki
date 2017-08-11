@@ -4,7 +4,7 @@ However, if you want to use a cluster of Apache Storm nodes (more **supervisors*
 
 The two docker images are:
 
-  - **[fmantuano/spamscope-debug](https://hub.docker.com/r/fmantuano/spamscope-debug/)**: with this image you can create a container that it reads the mails from disk and it makes JSON output file.
+  - **[fmantuano/spamscope-root](https://hub.docker.com/r/fmantuano/spamscope-root/)**: this image is the base for all SpamScope images.
 
   - **[fmantuano/spamscope-elasticsearch](https://hub.docker.com/r/fmantuano/spamscope-elasticsearch/)**: with this image you can create a container that it reads the mails from disk and it puts the output in Elasticsearch. You must have an Elasticsearch istance up & running.
 
