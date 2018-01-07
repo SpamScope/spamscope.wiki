@@ -7,7 +7,7 @@ For **Debian** system:
 
 ```
 apt-get -yqq update
-apt-get -yqq install cmake libffi-dev libfuzzy-dev libxml2-dev libxslt1-dev libyaml-dev p7zip-full python-dev python-pip unrar-free unzip zlib1g-dev
+apt-get -yqq install cmake libemail-outlook-message-perl libffi-dev libfuzzy-dev libxml2-dev libxslt1-dev libyaml-dev p7zip-full python-dev python-pip unrar-free unzip zlib1g-dev
 ```
 
 SpamScope automatically extracts attachments from mail and unzip (unrar, ...) the archives, so it uses `unrar-free, unzip, p7zip-full`.
